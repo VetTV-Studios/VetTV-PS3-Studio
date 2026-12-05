@@ -1,4 +1,4 @@
-# RetroRemakes PS3 Studio
+# VetTV PS3 Studio
 # Copyright (c) 2026 RetroRemakes. All rights reserved.
 # Licensed as described in LICENSE.txt; third-party credits are in NOTICE.md.
 import hashlib,tempfile,unittest,zipfile
@@ -10,7 +10,7 @@ from update_engine import apply_pending
 class UpdateTests(unittest.TestCase):
  def setUp(self):
   self.tmp=tempfile.TemporaryDirectory();self.root=Path(self.tmp.name)/'app';self.root.mkdir()
-  self.pkg=Path(self.tmp.name)/'release.zip';self.release='0.9.9';self.prefix='RetroRemakes-PS3-Studio-v'+self.release
+  self.pkg=Path(self.tmp.name)/'release.zip';self.release='0.9.9';self.prefix='VetTV-PS3-Studio-v'+self.release
   self.files={'bootstrap.py':'# new bootstrap','update_engine.py':'# new updater','studio/__init__.py':'VERSION = "0.9.9"',
               'studio/__main__.py':'#new main','studio/gui.py':'#new gui','studio/updater.py':'#new updater'}
  def tearDown(self):self.tmp.cleanup()

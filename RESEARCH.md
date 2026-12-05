@@ -1,9 +1,9 @@
-RetroRemakes PS3 Studio - Research & limits
+VetTV PS3 Studio - Research & limits
 
-RetroRemakes PS3 Studio is a RetroRemakes product.
+VetTV PS3 Studio is a VetTV-Studios fork of RetroRemakes PS3 Studio (original work Copyright (c) 2026 RetroRemakes).
 
 How it works
-The Studio uses the open-source ps3recomp recompiler, downloaded to your PC during setup, plus RetroRemakes' own runtime fixes. It translates a game's PPU code to C++, finds and translates SPU programs it can identify, bridges PS3 system library calls, and compiles a native Windows program. Your copy of RPCS3 is used to decrypt your EBOOT, to provide your own installed firmware files and as a reference to compare against.
+The Studio uses the open-source ps3recomp recompiler, downloaded to your PC during setup, plus the bundled runtime fixes (originally RetroRemakes'). It translates a game's PPU code to C++, finds and translates SPU programs it can identify, bridges PS3 system library calls, and compiles a native Windows program. Your copy of RPCS3 is used to decrypt your EBOOT, to provide your own installed firmware files and as a reference to compare against.
 
 What to expect
 - Any decrypted PS3 executable can be attempted. There is no list of supported games.

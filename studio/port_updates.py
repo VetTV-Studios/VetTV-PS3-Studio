@@ -1,4 +1,4 @@
-# RetroRemakes PS3 Studio
+# VetTV PS3 Studio
 # Copyright (c) 2026 RetroRemakes. All rights reserved.
 # Licensed as described in LICENSE.txt; third-party credits are in NOTICE.md.
 """Online updates for individual ports.
@@ -31,7 +31,7 @@ from pathlib import Path, PurePosixPath
 
 from . import release_package as rp
 
-SITE = "https://github.com/RemakerGamee/RetroRemakes-PS3-Studio"
+SITE = "https://github.com/VetTV-Studios/VetTV-PS3-Studio"
 MANIFEST_KIND = "retroremakes-port-update"
 MAX_PACKAGE = 64 * 1024 * 1024
 PORT_ID = re.compile(r"^[a-z0-9][a-z0-9-]{1,62}$")

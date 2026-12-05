@@ -1,4 +1,4 @@
-# RetroRemakes PS3 Studio
+# VetTV PS3 Studio
 # Copyright (c) 2026 RetroRemakes. All rights reserved.
 # Licensed as described in LICENSE.txt; third-party credits are in NOTICE.md.
 """HTTPS update checks and verified staging. Applying happens in bootstrap.py."""
@@ -13,8 +13,8 @@ import zipfile
 
 from . import VERSION
 
-APP_ID = 'retroremakes-ps3-studio'
-REPO_URL = 'https://github.com/RemakerGamee/RetroRemakes-PS3-Studio'
+APP_ID = 'vettv-ps3-studio'
+REPO_URL = 'https://github.com/VetTV-Studios/VetTV-PS3-Studio'
 CHANNEL_URL = REPO_URL + '/releases/latest/download/ps3-studio.json'
 MAX_PACKAGE = 20 * 1024 * 1024
 TOP_FILES = {'README.md','RESEARCH.md','REQUIREMENTS.md','LICENSE.txt','LICENSE-GPL-2.0.txt','NOTICE.md','START-STUDIO.bat',
@@ -35,7 +35,7 @@ def https_url(url):
 
 
 def fetch(url, maximum):
-    req = urllib.request.Request(https_url(url), headers={'User-Agent':'RetroRemakes-PS3-Studio/'+VERSION,
+    req = urllib.request.Request(https_url(url), headers={'User-Agent':'VetTV-PS3-Studio/'+VERSION,
                                                         'Cache-Control':'no-cache'})
     with urllib.request.urlopen(req, timeout=30) as response:
         https_url(response.geturl())
@@ -54,9 +54,9 @@ def validate_manifest(data):
     if not isinstance(data.get('size'), int) or not 1 <= data['size'] <= MAX_PACKAGE:
         raise ValueError('Invalid package size')
     https_url(data.get('url',''))
-    if not isinstance(data.get('root'), str) or not re.fullmatch(r'RetroRemakes-PS3-Studio-v\d+\.\d+\.\d+', data['root']):
+    if not isinstance(data.get('root'), str) or not re.fullmatch(r'VetTV-PS3-Studio-v\d+\.\d+\.\d+', data['root']):
         raise ValueError('Invalid package root')
-    if data['root'] != 'RetroRemakes-PS3-Studio-v'+data['version']:
+    if data['root'] != 'VetTV-PS3-Studio-v'+data['version']:
         raise ValueError('Package root and version disagree')
     return data
 

@@ -1,16 +1,16 @@
-# RetroRemakes PS3 Studio (Public Edition)
+# VetTV PS3 Studio
 
-**RetroRemakes PS3 Studio is a RetroRemakes product. Copyright (c) 2026 RetroRemakes.**
+**VetTV PS3 Studio is a VetTV-Studios fork of [RetroRemakes PS3 Studio](https://github.com/RemakerGamee/RetroRemakes-PS3-Studio). Original work Copyright (c) 2026 RetroRemakes; see LICENSE.txt and NOTICE.md for credits and licensing (MIT for files without RPCS3-derived code, GPL-2.0-only for the combined work). Updates for this fork come only from VetTV-Studios releases.**
 
 PS3 Studio is a desktop workbench for turning PlayStation 3 games you own into native PC builds using static recompilation. You add your own game, the Studio inspects it, generates source code, compiles it, and helps you test and fix it. Every build happens on your own PC from your own files.
 
-This public edition ships **only RetroRemakes' own program code**. It contains no games, no firmware, no decryption keys, no RPCS3 program files and no third-party source libraries. You provide all of those yourself. **Read REQUIREMENTS.md before you start** - it lists exactly what to install and where to get it.
+This edition ships **only program code** (the forked Studio and the bundled backend fixes). It contains no games, no firmware, no decryption keys, no RPCS3 program files and no third-party source libraries. You provide all of those yourself. **Read REQUIREMENTS.md before you start** - it lists exactly what to install and where to get it.
 
 > This is experimental software. A successful compile is not a playable game. Many titles need several rounds of fixes, and some will not work yet.
 
 ## Quick start (Windows 10/11, 64-bit)
 
-1. Download the latest release from https://github.com/RemakerGamee/RetroRemakes-PS3-Studio/releases and extract it to a folder you can write to, for example `D:\RetroRemakes\PS3-Studio`. Keep your games in a different folder.
+1. Download the latest release from https://github.com/VetTV-Studios/VetTV-PS3-Studio/releases and extract it to a folder you can write to, for example `D:\VetTV\PS3-Studio`. Keep your games in a different folder.
 2. Double-click **Install-Requirements.bat**. It installs Python, Git, CMake, Ninja and the Visual Studio Build Tools (with the right C++, Windows SDK and Clang parts) from their official sources, skipping anything you already have. Then **restart your PC**.
 3. Get **RPCS3** and the **PS3 firmware** yourself (the installer opens both download pages; details in REQUIREMENTS.md).
 4. Double-click **START-STUDIO.bat**.
@@ -41,7 +41,7 @@ Open the **Fix assistant** tab, pick a game and press **Diagnose**. You will see
 - Edit, save, then press **Rebuild with my changes**. Your edits are kept.
 
 **Ask AI for a fix**
-- Works with any AI service that offers a chat-completions style API, online or running locally on your PC. You supply your own account and key; RetroRemakes does not provide or pay for AI access.
+- Works with any AI service that offers a chat-completions style API, online or running locally on your PC. You supply your own account and key; VetTV-Studios does not provide or pay for AI access.
 - Enter the **Service address** (for example `https://<your-provider>/v1` or `http://localhost:<port>/v1` for a local server), the **Model** name, and your **API key** (leave the key blank for local servers). Press **Save AI settings**. These stay in your own workspace.
 - Press **Preview request** to see exactly what will be sent: the build report, the last 120 log lines and the test summary. No game files, firmware or keys are ever sent.
 - Press **Send**. If the reply contains a patch, review it, then press **Apply suggested patch**. Every touched file is backed up first; **Undo last patch** restores it.
@@ -62,7 +62,7 @@ Some games need many fixes to ps3recomp itself (a port's folder of numbered patc
 - **Rebuild existing attempt (keep fixes)**: recompiles your edited attempt without regenerating it.
 - **Test native build**: runs the build and records `native-play.log` and `native-test.json`.
 - **Test in RPCS3**: runs the original game in your own RPCS3 for comparison.
-- **Apply fixes to selected game / games**: applies RetroRemakes' built-in runtime fixes and rebuilds.
+- **Apply fixes to selected game / games**: applies the bundled runtime fixes and rebuilds.
 - **Stop (Escape)**: cancels the active job and keeps its logs.
 - **Export diagnostics**: a ZIP of reports and logs. Check it for personal paths before sharing.
 
@@ -75,7 +75,7 @@ Updates only replace program files. Your `workspace` folder is never touched, an
 
 ## Problems and questions
 
-Open an issue at https://github.com/RemakerGamee/RetroRemakes-PS3-Studio/issues. Leave out personal paths, and never attach game files.
+Open an issue at https://github.com/VetTV-Studios/VetTV-PS3-Studio/issues. Leave out personal paths, and never attach game files.
 
 ## Where your data lives
 
@@ -95,8 +95,8 @@ python -m unittest discover -s tests -v
 
 ## Ownership, license and credits
 
-RetroRemakes PS3 Studio, its interface, build pipeline, fix assistant and runtime fixes are the work of **RetroRemakes**. See LICENSE.txt.
+VetTV PS3 Studio is maintained by **VetTV-Studios** as a fork; its interface, build pipeline, fix assistant and runtime fixes originate with **RetroRemakes**. See LICENSE.txt and NOTICE.md.
 
 Some backend fix files build on open-source projects (ps3recomp, RPCS3 and others). Those portions keep their original authors' copyright and licenses, which the licenses themselves require to stay intact. Because a few files contain code derived from RPCS3 (GPL-2.0-only), the Studio as a whole is distributed under GPL-2.0-only; see NOTICE.md and LICENSE-GPL-2.0.txt.
 
-RPCS3, Fulton, Cartridge, ps3recomp and all game titles belong to their respective owners. RetroRemakes is not affiliated with Sony Interactive Entertainment. "PlayStation" and "PS3" are trademarks of Sony Interactive Entertainment Inc.
+RPCS3, Fulton, Cartridge, ps3recomp and all game titles belong to their respective owners. Neither VetTV-Studios nor RetroRemakes is affiliated with Sony Interactive Entertainment. "PlayStation" and "PS3" are trademarks of Sony Interactive Entertainment Inc.

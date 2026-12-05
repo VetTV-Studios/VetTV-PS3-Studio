@@ -1,4 +1,4 @@
-# RetroRemakes PS3 Studio
+# VetTV PS3 Studio
 # Copyright (c) 2026 RetroRemakes. All rights reserved.
 # Licensed as described in LICENSE.txt; third-party credits are in NOTICE.md.
 import argparse
@@ -8,7 +8,7 @@ from .core import Studio
 
 
 def main():
-    ap = argparse.ArgumentParser(description="RetroRemakes PS3 Port Studio")
+    ap = argparse.ArgumentParser(description="VetTV PS3 Studio")
     ap.add_argument("--home", help="Workspace directory")
     sub = ap.add_subparsers(dest="command")
     sub.add_parser("doctor")

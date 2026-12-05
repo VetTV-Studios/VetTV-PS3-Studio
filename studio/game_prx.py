@@ -1,4 +1,4 @@
-# RetroRemakes PS3 Studio
+# VetTV PS3 Studio
 # Copyright (c) 2026 RetroRemakes. All rights reserved.
 # Licensed as described in LICENSE.txt; third-party credits are in NOTICE.md.
 """Game-shipped PRX modules (.sprx/.prx in USRDIR), recompiled into the build.
@@ -123,7 +123,7 @@ def apply(port, game_root, eboot, backend, home, settings=None, python=None, emi
                 if lib != "!syslib" for nid, opd in ents.items()]
         exp_c = ",\n    ".join(f"{{0x{n:08X}u, 0x{v:08X}u}}" for n, v in rows) or "{0u, 0u}"
         register = out / f"{slug}_register.cpp"
-        register.write_text(f'''/* Generated at build time by RetroRemakes Studio (game_prx.py) from the
+        register.write_text(f'''/* Generated at build time by VetTV PS3 Studio (game_prx.py) from the
  * user's own {module.name}: registers the recompiled module with the runtime. */
 #include <stdint.h>
 #include "prx_loader.h"

@@ -1,4 +1,4 @@
-# RetroRemakes PS3 Studio
+# VetTV PS3 Studio
 # Copyright (c) 2026 RetroRemakes. All rights reserved.
 # Licensed as described in LICENSE.txt; third-party credits are in NOTICE.md.
 """Fix assistant: diagnose a game's latest build or test run, then fix it
@@ -25,7 +25,7 @@ MAX_LOG_LINES = 120
 MAX_REPORT_CHARS = 6000
 SYSTEM_PROMPT = (
     "You help people repair PS3 games that are being statically recompiled to native PC "
-    "code with RetroRemakes PS3 Studio (a ps3recomp-based pipeline). You get a build attempt's "
+    "code with VetTV PS3 Studio (a ps3recomp-based pipeline). You get a build attempt's "
     "report, its newest build log and the newest test log analysis. Explain the most likely "
     "cause in plain language, then give the smallest fix. When a fix changes files, include ONE "
     "unified diff in a ```diff block with paths relative to the build attempt folder "

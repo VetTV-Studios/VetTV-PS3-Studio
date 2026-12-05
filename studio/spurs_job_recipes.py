@@ -1,4 +1,4 @@
-# RetroRemakes PS3 Studio
+# VetTV PS3 Studio
 # Copyright (c) 2026 RetroRemakes. All rights reserved.
 # Licensed as described in LICENSE.txt; third-party credits are in NOTICE.md.
 """Build-time lifting of SPURS job binaries embedded in the player's EBOOT.
@@ -164,7 +164,7 @@ def apply(stage, elf, backend, already=()):
     if not lines:
         return {"applied": False, "reason": "no embedded job lifted", "skipped": skipped}
     reg = stage / "spu" / "rr_spurs_jobs_register.c"
-    body = ['/* Generated at build time by RetroRemakes Studio (spurs_job_recipes.py):',
+    body = ['/* Generated at build time by VetTV PS3 Studio (spurs_job_recipes.py):',
             ' * SPURS job binaries lifted from the user\'s own EBOOT. */',
             '#include "spu_context.h"', '#include "spu_workload.h"',
             'extern void spu_begin_image(int image_id);']

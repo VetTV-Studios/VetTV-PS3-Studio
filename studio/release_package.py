@@ -1,4 +1,4 @@
-# RetroRemakes PS3 Studio
+# VetTV PS3 Studio
 # Copyright (c) 2026 RetroRemakes. All rights reserved.
 # Licensed as described in LICENSE.txt; third-party credits are in NOTICE.md.
 """Build a Studio update package that contains only our own application files.
@@ -107,7 +107,7 @@ def main(argv=None):
     print(f"clean: {len(files)} files, no game-derived content, personal paths or tool names")
     if args.check or not args.out:
         return 0
-    root = f"RetroRemakes-PS3-Studio-v{VERSION}"
+    root = f"VetTV-PS3-Studio-v{VERSION}"
     out = Path(args.out) / f"{root}.zip"
     out.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
@@ -116,7 +116,7 @@ def main(argv=None):
             info.compress_type = zipfile.ZIP_DEFLATED
             z.writestr(info, path.read_bytes())
     data = out.read_bytes()
-    manifest = {"schema": 1, "app_id": "retroremakes-ps3-studio", "version": VERSION, "root": root,
+    manifest = {"schema": 1, "app_id": "vettv-ps3-studio", "version": VERSION, "root": root,
                 "size": len(data), "sha256": hashlib.sha256(data).hexdigest()}
     (out.parent / "ps3-studio.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     print(f"wrote {out} ({len(data)} bytes) and ps3-studio.json (add the download url before publishing)")

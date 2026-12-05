@@ -1,4 +1,4 @@
-# RetroRemakes PS3 Studio
+# VetTV PS3 Studio
 # Copyright (c) 2026 RetroRemakes. All rights reserved.
 # Licensed as described in LICENSE.txt; third-party credits are in NOTICE.md.
 """Patch packs tab: install, create and assign community fix sets."""
@@ -169,7 +169,7 @@ class PatchPacksPanel(ttk.Frame):
             values[key] = tk.StringVar(value=default)
             ttk.Entry(frame, textvariable=values[key], width=70).pack(fill="x", pady=(0, 6))
         fixes = tk.BooleanVar(value=False)
-        ttk.Checkbutton(frame, text="Apply RetroRemakes backend fixes before these patches "
+        ttk.Checkbutton(frame, text="Apply bundled backend fixes before these patches "
                         "(only if the patches were made on top of them)", variable=fixes).pack(anchor="w", pady=4)
         status = tk.StringVar(value=f"Patches from: {folder}")
         ttk.Label(frame, textvariable=status, wraplength=600).pack(anchor="w", pady=4)

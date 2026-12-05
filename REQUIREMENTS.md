@@ -1,6 +1,6 @@
-# What you need - RetroRemakes PS3 Studio (Public Edition)
+# What you need - VetTV PS3 Studio (Public Edition)
 
-RetroRemakes PS3 Studio is a RetroRemakes product. This edition ships only RetroRemakes' program code.
+VetTV PS3 Studio is a VetTV-Studios fork of RetroRemakes PS3 Studio. It ships program code only (original work Copyright (c) 2026 RetroRemakes).
 
 > **Easiest way:** double-click **Install-Requirements.bat** (or press **Install everything needed** in Settings & setup). It installs every program in section 2, plus Node.js if you want it, from their official sources using Windows' built-in installer (winget), then opens the RPCS3 and firmware download pages. Restart your PC afterwards. The tables below are for checking, or for installing by hand.
 
@@ -42,7 +42,7 @@ After installing, restart your PC so the new PATH entries take effect.
 
 ## 4. Downloaded by the Studio during setup
 
-When you press **Install backend + Python dependencies**, the Studio downloads the open-source **ps3recomp** recompiler (https://github.com/sp00nznet/ps3recomp) at a pinned version, applies RetroRemakes' fixes on top, and creates a private Python environment with its requirements. This needs internet access once.
+When you press **Install backend + Python dependencies**, the Studio downloads the open-source **ps3recomp** recompiler (https://github.com/sp00nznet/ps3recomp) at a pinned version, applies the bundled backend fixes (originally RetroRemakes') on top, and creates a private Python environment with its requirements. This needs internet access once.
 
 ## 5. Check that it all works
 
