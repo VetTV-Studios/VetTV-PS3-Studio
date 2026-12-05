@@ -1,4 +1,4 @@
-# RetroRemakes PS3 Studio
+# VetTV PS3 Studio
 # Copyright (c) 2026 RetroRemakes. All rights reserved.
 # Licensed as described in LICENSE.txt; third-party credits are in NOTICE.md.
 """Lift SPU code that a game builds in local store at run time.
@@ -198,7 +198,7 @@ def apply(stage, project_dir, fixes_root, backend, emit=print):
                      "data_words_halting": info["data_words_halting"]})
     if not sets:
         return {"applied": False, "reason": "no snapshot lifted", "skipped": skipped}
-    body = ['/* Generated at build time by RetroRemakes Studio (spu_snapshot_recipes.py):',
+    body = ['/* Generated at build time by VetTV PS3 Studio (spu_snapshot_recipes.py):',
             ' * SPU code the game built in local store at run time, lifted from snapshots',
             ' * taken on this machine. Each function is used only while the lifted code',
             ' * bytes still match (code-range guard); data around it is ignored. */',

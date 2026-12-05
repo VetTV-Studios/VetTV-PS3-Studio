@@ -1,4 +1,4 @@
-# RetroRemakes PS3 Studio
+# VetTV PS3 Studio
 # Copyright (c) 2026 RetroRemakes. All rights reserved.
 # Licensed as described in LICENSE.txt; third-party credits are in NOTICE.md.
 from __future__ import annotations
@@ -70,7 +70,7 @@ def _decrypt_feature():
 class App(tk.Tk):
     def __init__(self, home=None):
         super().__init__()
-        self.title(f"RetroRemakes · PS3 Port Studio {VERSION} · Public Edition")
+        self.title(f"VetTV · PS3 Studio {VERSION} · Public Edition")
         self.geometry(f"{min(1180, self.winfo_screenwidth()-50)}x{min(800, self.winfo_screenheight()-80)}")
         self.minsize(960, 620)
         self.configure(bg="#edf6fc")
@@ -540,7 +540,7 @@ class App(tk.Tk):
         f = self.frame('Online updates')
         ttk.Label(f, text='Keep PS3 Studio up to date', font=('Segoe UI',17,'bold')).pack(anchor='w',pady=(0,12))
         ttk.Label(f, text=f'Installed version: {VERSION}').pack(anchor='w')
-        self.update_status = tk.StringVar(value='Ready to check the RetroRemakes update channel')
+        self.update_status = tk.StringVar(value='Ready to check the VetTV-Studios update channel')
         ttk.Label(f, textvariable=self.update_status, wraplength=850).pack(anchor='w',pady=12)
         self.auto_updates = tk.BooleanVar(value=self.studio.state['settings'].get('check_updates_on_start',False))
         ttk.Checkbutton(f, text='Check for updates when Studio opens',variable=self.auto_updates,command=self.save_update_preference).pack(anchor='w',pady=8)

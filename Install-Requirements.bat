@@ -1,11 +1,11 @@
 @echo off
-rem RetroRemakes PS3 Studio
+rem VetTV PS3 Studio
 rem Copyright (c) 2026 RetroRemakes. All rights reserved.
 setlocal
-title RetroRemakes PS3 Studio - install requirements
+title VetTV PS3 Studio - install requirements
 cd /d "%~dp0"
 echo.
-echo  RetroRemakes PS3 Studio - install everything it needs
+echo  VetTV PS3 Studio - install everything it needs
 echo  =====================================================
 echo  This installs, from each program's official source:
 echo    - Python 3.12 (with Tcl/Tk)

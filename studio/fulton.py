@@ -1,4 +1,4 @@
-# RetroRemakes PS3 Studio
+# VetTV PS3 Studio
 # Copyright (c) 2026 RetroRemakes. All rights reserved.
 # Licensed as described in LICENSE.txt; third-party credits are in NOTICE.md.
 """PS3-only Fulton catalog/source integration. Fulton files are read-only."""
@@ -122,7 +122,7 @@ def sync(studio, force=False, emit=print, cancel=None):
     entries=catalog(studio)
     if force or time.time()-old.get('checked',0)>86400:
         try:
-            with urlopen(Request(CURATED,headers={'User-Agent':'RetroRemakes-PS3-Studio'}),timeout=12) as response:
+            with urlopen(Request(CURATED,headers={'User-Agent':'VetTV-PS3-Studio'}),timeout=12) as response:
                 if not response.geturl().startswith('https://raw.githubusercontent.com/'):
                     raise ValueError('Unexpected catalog origin')
                 raw=response.read(8*1024*1024+1)

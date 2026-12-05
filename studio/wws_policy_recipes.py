@@ -1,4 +1,4 @@
-# RetroRemakes PS3 Studio
+# VetTV PS3 Studio
 # Copyright (c) 2026 RetroRemakes. All rights reserved.
 # Licensed as described in LICENSE.txt; third-party credits are in NOTICE.md.
 """Build-time recipes for raw WWS job-manager policy modules.
@@ -124,7 +124,7 @@ __attribute__((constructor)) static void rr_{p}_policy_register(void)
 def _register_source(recipe, poll):
     p, image = recipe["prefix"], recipe["image_id"]
     if poll is None:
-        return f'''/* Generated at build time by RetroRemakes Studio (wws_policy_recipes.py)
+        return f'''/* Generated at build time by VetTV PS3 Studio (wws_policy_recipes.py)
  * for {recipe["title"]}: registers the raw WWS policy module lifted from the
  * user's own EBOOT (older WWS version: no idle-poll classifier). */
 #include "spu_context.h"
@@ -134,7 +134,7 @@ extern void {p}_spu_recomp_register(void);
 ''' + _register_tail(recipe)
     poll_bytes = ", ".join(f"0x{b:02X}" for b in poll)
     pc, ls = recipe["poll"]["pc"], recipe["poll"]["ls"]
-    return f'''/* Generated at build time by RetroRemakes Studio (wws_policy_recipes.py)
+    return f'''/* Generated at build time by VetTV PS3 Studio (wws_policy_recipes.py)
  * for {recipe["title"]}: registers the raw WWS policy module lifted from the
  * user's own EBOOT. The poll bytes below were read from that EBOOT. */
 #include "spu_context.h"

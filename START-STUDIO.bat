@@ -23,7 +23,7 @@ if errorlevel 1 pause
 exit /b
 :missing
 echo Run Install-Requirements.bat to install everything PS3 Studio needs, then reopen this launcher.
-rem RetroRemakes PS3 Studio
+rem VetTV PS3 Studio
 rem Copyright (c) 2026 RetroRemakes. All rights reserved.
 echo Or install Python 3.11+ with Tcl/Tk yourself.
 echo https://www.python.org/downloads/windows/

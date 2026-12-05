@@ -1,6 +1,6 @@
-# Updating RetroRemakes PS3 Studio
+# Updating VetTV PS3 Studio
 
-RetroRemakes PS3 Studio is a RetroRemakes product. New versions are published at https://github.com/RemakerGamee/RetroRemakes-PS3-Studio/releases
+VetTV PS3 Studio is a VetTV-Studios fork. New versions of this fork are published at https://github.com/VetTV-Studios/VetTV-PS3-Studio/releases
 
 ## Automatic
 
@@ -8,7 +8,7 @@ Open **Online updates** and press **Check for updates** (or tick "Check for upda
 
 ## By hand
 
-1. Download `RetroRemakes-PS3-Studio-vX.Y.Z.zip` from the releases page.
+1. Download `VetTV-PS3-Studio-vX.Y.Z.zip` from the releases page.
 2. Open **Online updates**, press **Install update from ZIP…** and choose the file.
 3. Press **Restart to apply**.
 

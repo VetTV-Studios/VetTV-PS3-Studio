@@ -1,6 +1,6 @@
-# Patch packs - RetroRemakes PS3 Studio
+# Patch packs - VetTV PS3 Studio
 
-RetroRemakes PS3 Studio is a RetroRemakes product.
+VetTV PS3 Studio is a VetTV-Studios fork of RetroRemakes PS3 Studio.
 
 A **patch pack** is a set of fixes for one game: for example a port's folder of 200+ numbered ps3recomp patches. When a game matches a pack, the Studio:
 
@@ -93,7 +93,7 @@ my-pack/
 | `backend.repository` | Where to download that revision if it is not already present. Default: the official ps3recomp repository. A fork works too. |
 | `backend.patches` | Patch files (glob patterns), applied in file-name order. |
 | `backend.strip` | Leading path parts to strip, like `patch -p1`. Default 1 (`a/` and `b/` prefixes). |
-| `backend.studio_fixes` | Apply RetroRemakes' own backend fixes first. Default: on only when no revision is given. Leave off for patch sets made against plain ps3recomp. |
+| `backend.studio_fixes` | Apply the bundled backend fixes (originally RetroRemakes') first. Default: on only when no revision is given. Leave off for patch sets made against plain ps3recomp. |
 | `project.files` | A folder copied over the generated `port/` project (custom CMakeLists.txt, HLE files, configs...). |
 | `project.patches` | Patches applied to the generated `port/` project. |
 | `env` | Environment variables set when the native build is tested. |

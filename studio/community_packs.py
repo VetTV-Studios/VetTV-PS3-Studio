@@ -1,4 +1,4 @@
-# RetroRemakes PS3 Studio
+# VetTV PS3 Studio
 # Copyright (c) 2026 RetroRemakes. All rights reserved.
 # Licensed as described in LICENSE.txt; third-party credits are in NOTICE.md.
 """Community patch packs: browse the shared index, install with a checksum, share your own.
@@ -28,7 +28,7 @@ MARKER = ".community.json"
 SYNC_EVERY = 6 * 3600
 MAX_INDEX = 4 * 1024 * 1024
 MAX_PACK = 256 * 1024 * 1024
-_HEADERS = {"User-Agent": "RetroRemakes-PS3-Studio/" + VERSION, "Cache-Control": "no-cache"}
+_HEADERS = {"User-Agent": "VetTV-PS3-Studio/" + VERSION, "Cache-Control": "no-cache"}
 
 
 def _https(url):

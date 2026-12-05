@@ -1,7 +1,8 @@
 # Notices
 
+VetTV PS3 Studio is a VetTV-Studios fork of RetroRemakes PS3 Studio.
 RetroRemakes PS3 Studio - Copyright (c) 2026 RetroRemakes. All rights reserved.
-The Studio's own code is RetroRemakes' work. The projects below are credited as their licenses require.
+The Studio's own code is RetroRemakes' work (plus VetTV-Studios modifications in this fork). The projects below are credited as their licenses require.
 
 # Third-party notices
 
